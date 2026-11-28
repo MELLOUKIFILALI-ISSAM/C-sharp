@@ -1,0 +1,60 @@
+﻿using BookStore.Domain.Entities;
+using BookStore.Domain.Repositories;
+using Microsoft.EntityFrameworkCore;
+using BookStore.Domain.Enum;
+
+namespace BookStore.Infrastructure.Repositories
+{
+    public class CaddyRepository(BookStoreContext context) : ICaddyRepository
+    {
+        public async Task<Caddy?> GetByIdAsync(int id)
+        {
+            return await context.Caddies
+                .Include(c => c.Items)
+                .ThenInclude(i => i.Book)
+                .FirstOrDefaultAsync(c => c.Id == id);
+        }
+        public async Task SaveChangesAsync()
+        {
+            await context.SaveChangesAsync();
+        }
+        public async Task DeleteAsync(Caddy caddy)
+        {
+            context.Caddies.Remove(caddy);
+            await context.SaveChangesAsync();
+        }
+        public async Task<PaymentResult> PayAsync(int caddyId, decimal amount, IReadOnlyCollection<CaddyLine> lines)
+        {
+            var caddy = await GetByIdAsync(caddyId);
+            if (caddy == null)
+            {
+                throw new ArgumentException($"Caddy with ID {caddyId} not found.");
+            }
+            if (caddy.IsPaid)
+            {
+                return PaymentResult.AlreadyPaid;
+            }
+            // Check stock availability
+            foreach (var line in lines)
+            {
+                var book = await context.Books.FindAsync(line.BookId);
+                if (book == null || book.Stock < line.Quantity)
+                {
+                    return PaymentResult.InsufficientStock;
+                }
+            }
+            // Deduct stock and mark caddy as paid
+            foreach (var line in lines)
+            {
+                var book = await context.Books.FindAsync(line.BookId);
+                if (book != null)
+                {
+                    book.Stock -= line.Quantity;
+                }
+            }
+            caddy.IsPaid = true;
+            await SaveChangesAsync();
+            return PaymentResult.Paid;
+        }
+    }
+}
