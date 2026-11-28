@@ -1,0 +1,12 @@
+﻿using BookStore.Domain.Entities;
+using BookStore.Domain.Enum;
+namespace BookStore.Domain.Repositories
+{
+    public interface ICaddyRepository
+    {
+        Task<Caddy?> GetByIdAsync(int id);
+        Task SaveChangesAsync();
+        Task DeleteAsync(Caddy caddy);
+        Task<PaymentResult> PayAsync(int caddyId, decimal amount, IReadOnlyCollection<CaddyLine> lines);
+    }
+}

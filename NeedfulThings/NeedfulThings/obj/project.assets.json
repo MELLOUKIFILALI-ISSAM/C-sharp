@@ -3675,7 +3675,8 @@
       "Microsoft.EntityFrameworkCore.Tools >= 10.0.12",
       "Riok.Mapperly >= 4.3.1",
       "Scalar.AspNetCore >= 2.17.14",
-      "Serilog.AspNetCore >= 10.0.0"
+      "Serilog.AspNetCore >= 10.0.0",
+      "System.Security.Cryptography.Pkcs >= 9.0.11"
     ]
   },
   "packageFolders": {
@@ -3768,6 +3769,10 @@
           "Serilog.AspNetCore": {
             "target": "Package",
             "version": "[10.0.0, )"
+          },
+          "System.Security.Cryptography.Pkcs": {
+            "target": "Package",
+            "version": "[9.0.11, )"
           }
         },
         "imports": [

@@ -1,12 +1,8 @@
-﻿namespace BookStore.Domain.Entities
+﻿namespace BookStore.Domain.Entities;
+
+public class Subject
 {
-    public class Subject
-    {
-        public int Id { get; set; }
-        public string Name
-        {
-            get; set;
-        } = string.Empty;
-        public ICollection<Book> Books { get; set; } = new List<Book>();
-    }
+    public int Id { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public ICollection<Book> Books { get; set; } = new List<Book>();
 }
