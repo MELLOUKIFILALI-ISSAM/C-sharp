@@ -14,11 +14,11 @@ public record ClientDto(
     string? Phone);
 
 public record ClientInputDto(
-    [property: Required, StringLength(50)] string LastName,
-    [property: Required, StringLength(50)] string FirstName,
-    [property: Required, EmailAddress, StringLength(254)] string Email,
-    [property: Required, StringLength(200)] string Address,
-    [property: Required, StringLength(20)] string PostalCode,
-    [property: Required, StringLength(100)] string City,
-    [property: Required, StringLength(100)] string Country,
-    [property: StringLength(30)] string? Phone);
+    [param: Required, StringLength(50)] string LastName,
+    [param: Required, StringLength(50)] string FirstName,
+    [param: Required, EmailAddress, StringLength(254)] string Email,
+    [param: Required, StringLength(200)] string Address,
+    [param: Required, StringLength(20)] string PostalCode,
+    [param: Required, StringLength(100)] string City,
+    [param: Required, StringLength(100)] string Country,
+    [param: StringLength(30)] string? Phone);

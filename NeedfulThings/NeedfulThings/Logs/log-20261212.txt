@@ -1,0 +1,404 @@
+{yyyy-MM-dd HH:mm:ss} [ERR] Failed executing DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[id], [s].[name]
+FROM [subjects] AS [s]
+{yyyy-MM-dd HH:mm:ss} [ERR] An exception occurred while iterating over the results of a query for context type 'BookStore.Infrastructure.BookStoreContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'subjects'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:664372b1-ea42-41ce-8a39-890d5b091be5
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'subjects'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:664372b1-ea42-41ce-8a39-890d5b091be5
+Error Number:208,State:1,Class:16
+{yyyy-MM-dd HH:mm:ss} [ERR] Failed executing DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[id], [s].[name]
+FROM [subjects] AS [s]
+{yyyy-MM-dd HH:mm:ss} [ERR] An exception occurred while iterating over the results of a query for context type 'BookStore.Infrastructure.BookStoreContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'subjects'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:9c7bf172-628f-4b63-b8f8-16bd98065c73
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'subjects'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:9c7bf172-628f-4b63-b8f8-16bd98065c73
+Error Number:208,State:1,Class:16
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 227.5721 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 18.4480 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 35.1447 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 37.7780 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors responded 200 in 164.6754 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 208.7684 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 55.3323 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 54.9798 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 54.4592 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET / responded 307 in 1.0897 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET / responded 404 in 0.3150 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects responded 307 in 0.1010 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects responded 200 in 156.1771 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /favicon.ico responded 404 in 0.0345 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 180.9424 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 50.9182 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 50.9353 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 36.0114 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects responded 307 in 0.8390 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects responded 200 in 136.1527 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors responded 307 in 0.1161 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors responded 200 in 111.3176 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 307 in 0.0393 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 200 in 173.0950 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/clients responded 307 in 0.0340 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/clients responded 200 in 22.4705 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies responded 307 in 0.0305 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies responded 200 in 142.8425 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/sellers responded 307 in 0.0416 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/sellers responded 200 in 24.3703 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 307 in 0.0290 ms
+{yyyy-MM-dd HH:mm:ss} [ERR] HTTP POST /api/authors responded 500 in 44.8168 ms
+System.InvalidOperationException: Record type 'BookStore.Application.DTOs.AuthorInputDto' has validation metadata defined on property 'FirstName' that will be ignored. 'FirstName' is a parameter in the record primary constructor and validation metadata must be associated with the constructor parameter.
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ModelMetadata.ThrowIfRecordTypeHasValidationOnProperties()
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.Enumerator..ctor(ModelMetadata modelMetadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.GetChildren(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitChildren(IValidationStrategy strategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitComplexType(IValidationStrategy defaultStrategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitImplementation(ModelMetadata& metadata, String& key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.Visit(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ObjectModelValidator.Validate(ActionContext actionContext, ValidationStateDictionary validationState, String prefix, Object model, ModelMetadata metadata, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.EnforceBindRequiredAndValidate(ObjectModelValidator baseObjectValidator, ActionContext actionContext, ParameterDescriptor parameter, ModelMetadata metadata, ModelBindingContext modelBindingContext, ModelBindingResult modelBindingResult, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+{yyyy-MM-dd HH:mm:ss} [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Record type 'BookStore.Application.DTOs.AuthorInputDto' has validation metadata defined on property 'FirstName' that will be ignored. 'FirstName' is a parameter in the record primary constructor and validation metadata must be associated with the constructor parameter.
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ModelMetadata.ThrowIfRecordTypeHasValidationOnProperties()
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.Enumerator..ctor(ModelMetadata modelMetadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.GetChildren(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitChildren(IValidationStrategy strategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitComplexType(IValidationStrategy defaultStrategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitImplementation(ModelMetadata& metadata, String& key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.Visit(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ObjectModelValidator.Validate(ActionContext actionContext, ValidationStateDictionary validationState, String prefix, Object model, ModelMetadata metadata, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.EnforceBindRequiredAndValidate(ObjectModelValidator baseObjectValidator, ActionContext actionContext, ParameterDescriptor parameter, ModelMetadata metadata, ModelBindingContext modelBindingContext, ModelBindingResult modelBindingResult, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 307 in 0.0584 ms
+{yyyy-MM-dd HH:mm:ss} [ERR] HTTP POST /api/authors responded 500 in 20.0498 ms
+System.InvalidOperationException: Record type 'BookStore.Application.DTOs.AuthorInputDto' has validation metadata defined on property 'FirstName' that will be ignored. 'FirstName' is a parameter in the record primary constructor and validation metadata must be associated with the constructor parameter.
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ModelMetadata.ThrowIfRecordTypeHasValidationOnProperties()
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.Enumerator..ctor(ModelMetadata modelMetadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.GetChildren(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitChildren(IValidationStrategy strategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitComplexType(IValidationStrategy defaultStrategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitImplementation(ModelMetadata& metadata, String& key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.Visit(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ObjectModelValidator.Validate(ActionContext actionContext, ValidationStateDictionary validationState, String prefix, Object model, ModelMetadata metadata, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.EnforceBindRequiredAndValidate(ObjectModelValidator baseObjectValidator, ActionContext actionContext, ParameterDescriptor parameter, ModelMetadata metadata, ModelBindingContext modelBindingContext, ModelBindingResult modelBindingResult, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+{yyyy-MM-dd HH:mm:ss} [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Record type 'BookStore.Application.DTOs.AuthorInputDto' has validation metadata defined on property 'FirstName' that will be ignored. 'FirstName' is a parameter in the record primary constructor and validation metadata must be associated with the constructor parameter.
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ModelMetadata.ThrowIfRecordTypeHasValidationOnProperties()
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.Enumerator..ctor(ModelMetadata modelMetadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.GetChildren(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitChildren(IValidationStrategy strategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitComplexType(IValidationStrategy defaultStrategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitImplementation(ModelMetadata& metadata, String& key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.Visit(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ObjectModelValidator.Validate(ActionContext actionContext, ValidationStateDictionary validationState, String prefix, Object model, ModelMetadata metadata, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.EnforceBindRequiredAndValidate(ObjectModelValidator baseObjectValidator, ActionContext actionContext, ParameterDescriptor parameter, ModelMetadata metadata, ModelBindingContext modelBindingContext, ModelBindingResult modelBindingResult, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 400 in 53.5096 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 257.0851 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 74.8969 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 74.7194 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 42.6114 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 307 in 2.7196 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 243.9375 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 46.2036 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 46.2105 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 201 in 551.8275 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 32.7865 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.1041 ms
+{yyyy-MM-dd HH:mm:ss} [ERR] HTTP POST /api/books responded 500 in 45.7723 ms
+System.InvalidOperationException: Record type 'BookStore.Application.DTOs.BookInputDto' has validation metadata defined on property 'StockQuantity' that will be ignored. 'StockQuantity' is a parameter in the record primary constructor and validation metadata must be associated with the constructor parameter.
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ModelMetadata.ThrowIfRecordTypeHasValidationOnProperties()
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.Enumerator..ctor(ModelMetadata modelMetadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.GetChildren(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitChildren(IValidationStrategy strategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitComplexType(IValidationStrategy defaultStrategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitImplementation(ModelMetadata& metadata, String& key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.Visit(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ObjectModelValidator.Validate(ActionContext actionContext, ValidationStateDictionary validationState, String prefix, Object model, ModelMetadata metadata, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.EnforceBindRequiredAndValidate(ObjectModelValidator baseObjectValidator, ActionContext actionContext, ParameterDescriptor parameter, ModelMetadata metadata, ModelBindingContext modelBindingContext, ModelBindingResult modelBindingResult, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+{yyyy-MM-dd HH:mm:ss} [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Record type 'BookStore.Application.DTOs.BookInputDto' has validation metadata defined on property 'StockQuantity' that will be ignored. 'StockQuantity' is a parameter in the record primary constructor and validation metadata must be associated with the constructor parameter.
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ModelMetadata.ThrowIfRecordTypeHasValidationOnProperties()
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.Enumerator..ctor(ModelMetadata modelMetadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.DefaultComplexObjectValidationStrategy.GetChildren(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitChildren(IValidationStrategy strategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitComplexType(IValidationStrategy defaultStrategy)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.VisitImplementation(ModelMetadata& metadata, String& key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidationVisitor.Visit(ModelMetadata metadata, String key, Object model)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ObjectModelValidator.Validate(ActionContext actionContext, ValidationStateDictionary validationState, String prefix, Object model, ModelMetadata metadata, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.EnforceBindRequiredAndValidate(ObjectModelValidator baseObjectValidator, ActionContext actionContext, ParameterDescriptor parameter, ModelMetadata metadata, ModelBindingContext modelBindingContext, ModelBindingResult modelBindingResult, Object container)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 267.6571 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 14.5569 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 15.0889 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 46.5985 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 307 in 1.1656 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 201 in 406.8807 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0948 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 201 in 320.2684 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/author responded 307 in 0.0607 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/author responded 200 in 151.0639 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/author responded 307 in 0.0554 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/author responded 200 in 16.9537 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/subject responded 307 in 0.1015 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/subject responded 200 in 23.6134 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/12/books responded 307 in 0.0585 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/12/books responded 200 in 60.7819 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1/books responded 307 in 0.0582 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1/books responded 200 in 7.3305 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/1/books responded 307 in 0.0531 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/1/books responded 200 in 42.6810 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/31/author/1 responded 307 in 0.0614 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/31/author/1 responded 204 in 41.3871 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/31/subject/2 responded 307 in 0.0763 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/31/subject/2 responded 204 in 20.8936 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/author responded 307 in 0.0810 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/author responded 200 in 5.5129 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/subject responded 307 in 0.0634 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31/subject responded 200 in 4.6649 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/12/books responded 307 in 0.0633 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/12/books responded 200 in 5.4722 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1/books responded 307 in 0.0880 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1/books responded 200 in 9.9869 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/2/books responded 307 in 0.0809 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/2/books responded 200 in 9.5763 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/31 responded 307 in 0.0787 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/31 responded 204 in 65.0200 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31 responded 307 in 0.0643 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/31 responded 404 in 149.9088 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 307 in 0.0592 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 201 in 91.0435 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/clients/7/caddies responded 307 in 0.0361 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/clients/7/caddies responded 200 in 127.9415 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 307 in 0.0663 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 201 in 11.0221 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 307 in 0.0625 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 201 in 8.5126 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 307 in 0.0632 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients responded 201 in 7.2251 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/clients/10/caddies responded 307 in 0.0583 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/clients/10/caddies responded 200 in 6.3091 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients/10/caddies responded 307 in 0.0795 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/clients/10/caddies responded 201 in 83.6490 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/11 responded 307 in 0.0588 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/11 responded 200 in 63.9362 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/caddies/11/items responded 307 in 0.0525 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/caddies/11/items responded 201 in 170.6312 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/11/items responded 307 in 0.0632 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/11/items responded 200 in 18.1561 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 307 in 0.0781 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 201 in 154.0096 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 307 in 0.0972 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/authors responded 415 in 54.4311 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects responded 307 in 0.0640 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects responded 200 in 55.7229 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/6 responded 307 in 0.0333 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/6 responded 200 in 23.8120 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/6/books responded 307 in 0.0431 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/subjects/6/books responded 200 in 25.0158 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 307 in 0.0212 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 415 in 16.9930 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 307 in 0.0232 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 415 in 5.7095 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1 responded 307 in 0.0363 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1 responded 200 in 25.2287 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 307 in 0.0192 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 204 in 15.3338 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 307 in 0.0125 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 204 in 9.5244 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 307 in 0.0246 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/authors/1 responded 204 in 4.2563 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 307 in 0.0154 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 405 in 0.5453 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 307 in 0.0203 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 405 in 0.1921 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 307 in 0.0473 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 405 in 0.0487 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP OPTIONS /api/authors/1 responded 307 in 0.0289 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP OPTIONS /api/authors/1 responded 405 in 0.0587 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1 responded 307 in 0.0180 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/1 responded 200 in 12.1043 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 307 in 0.0379 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/authors/1 responded 405 in 0.0491 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 307 in 0.0287 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 409 in 82.0429 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0745 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 400 in 14.8163 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0201 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 400 in 109.8669 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0313 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 400 in 81.5252 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0154 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 201 in 32.5134 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 307 in 0.0457 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 409 in 72.5872 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/4 responded 307 in 0.0279 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/4 responded 409 in 69.9872 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 307 in 0.0253 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 409 in 54.7656 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 307 in 0.0147 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 200 in 74.6705 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/32 responded 307 in 0.0171 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/32 responded 204 in 32.8066 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0220 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 201 in 21.0708 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/33 responded 307 in 0.0205 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/33 responded 204 in 40.9822 ms

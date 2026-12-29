@@ -14,11 +14,11 @@ public record BookDto(
     int PublishYear);
 
 public record BookInputDto(
-    [property: Range(1, int.MaxValue)] int AuthorId,
-    [property: Range(1, int.MaxValue)] int SubjectId,
-    [property: Required, StringLength(200)] string Title,
-    [property: Required] string Isbn,
-    [property: Range(1, int.MaxValue)] int PageCount,
-    [property: Range(0, int.MaxValue)] int StockQuantity,
+    [param: Range(1, int.MaxValue)] int AuthorId,
+    [param: Range(1, int.MaxValue)] int SubjectId,
+    [param: Required, StringLength(200)] string Title,
+    [param: Required] string Isbn,
+    [param: Range(1, int.MaxValue)] int PageCount,
+    [param: Range(0, int.MaxValue)] int StockQuantity,
     decimal Price,
     int PublishYear);
