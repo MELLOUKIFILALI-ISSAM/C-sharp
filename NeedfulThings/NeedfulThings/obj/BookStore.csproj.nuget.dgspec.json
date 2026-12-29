@@ -1,31 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj": {}
+    "/home/runner/work/C-sharp/C-sharp/NeedfulThings/NeedfulThings/BookStore.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj": {
+    "/home/runner/work/C-sharp/C-sharp/NeedfulThings/NeedfulThings/BookStore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj",
+        "projectUniqueName": "/home/runner/work/C-sharp/C-sharp/NeedfulThings/NeedfulThings/BookStore.csproj",
         "projectName": "BookStore",
-        "projectPath": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj",
-        "packagesPath": "C:\\Users\\Issam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\obj\\",
+        "projectPath": "/home/runner/work/C-sharp/C-sharp/NeedfulThings/NeedfulThings/BookStore.csproj",
+        "packagesPath": "/tmp/codeql-scratch-92ee9d8b4c708ab7/dbs/csharp/working/packages",
+        "outputPath": "/home/runner/work/C-sharp/C-sharp/NeedfulThings/NeedfulThings/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Issam\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/home/runner/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -49,7 +43,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -111,6 +105,20 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.linux-x64",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -119,7 +127,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
