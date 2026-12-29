@@ -1,0 +1,7 @@
+id,last_name,first_name,email,address,postal_code,city,country,phone
+1,Dupont,Marie,marie.dupont@example.com,12 rue des Lilas,4000,Liège,Belgique,+32 4 222 33 44
+2,Martin,Paul,paul.martin@example.com,5 avenue Louise,1050,Bruxelles,Belgique,+32 2 555 12 12
+3,Lefevre,Sophie,sophie.lefevre@example.com,8 place Saint-Lambert,4000,Liège,Belgique,
+4,Janssens,Luc,luc.janssens@example.com,21 Meir,2000,Anvers,Belgique,+32 3 444 55 66
+5,Bernard,Camille,camille.bernard@example.com,3 rue de la Paix,75002,Paris,France,+33 1 42 00 00 00
+6,Rossi,Marco,marco.rossi@example.com,10 via Roma,00184,Rome,Italie,

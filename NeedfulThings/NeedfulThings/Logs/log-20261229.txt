@@ -1,0 +1,101 @@
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 189.4143 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 16.5610 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 200 in 66.8261 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 22.6685 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/favicon.svg responded 200 in 0.4406 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 160.7278 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 53.5390 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 53.5391 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 25.4465 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 307 in 0.7147 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 200 in 217.5494 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies responded 307 in 0.0926 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies responded 200 in 196.3557 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/1/author/2 responded 307 in 0.0365 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/1/author/2 responded 204 in 178.0182 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/2/books responded 307 in 0.0426 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors/2/books responded 200 in 32.1447 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/caddies/5/items responded 307 in 0.0349 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/caddies/5/items responded 201 in 226.9988 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/1/author/2 responded 307 in 0.0316 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/1/author/2 responded 204 in 7.3894 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/1 responded 307 in 0.0343 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/books/1 responded 204 in 50.2888 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/5 responded 307 in 0.0345 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/5 responded 200 in 10.2445 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/sellers responded 307 in 0.0337 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/sellers responded 201 in 39.1014 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/sellers/4/books responded 307 in 0.0396 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/sellers/4/books responded 201 in 47.8504 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/3/sellers responded 307 in 0.0337 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books/3/sellers responded 200 in 24.6592 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 307 in 0.0689 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/books responded 200 in 25.1848 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies responded 307 in 0.0359 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies responded 200 in 32.4880 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0382 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 400 in 162.4981 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 307 in 0.0363 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 409 in 45.6931 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 307 in 0.0408 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/books responded 400 in 40.9033 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 307 in 0.0422 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/books/1 responded 409 in 22.3153 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/caddies/1/items responded 307 in 0.0415 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP POST /api/caddies/1/items responded 409 in 28.5299 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/caddies/1 responded 307 in 0.0315 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP DELETE /api/caddies/1 responded 409 in 50.3118 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/7/items responded 307 in 0.2418 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/7/items responded 200 in 10.8238 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 157.1415 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 54.5856 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 54.5587 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 27.1408 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/7/items responded 307 in 0.7921 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/7/items responded 200 in 250.4030 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 170.1767 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 46.5405 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 46.5389 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 29.2973 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/7 responded 307 in 0.6616 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/caddies/7 responded 200 in 262.6431 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7/items/7 responded 307 in 0.0592 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7/items/7 responded 204 in 190.9928 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7 responded 307 in 0.0408 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7 responded 409 in 69.1899 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7/items/7 responded 307 in 0.0335 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7/items/7 responded 204 in 5.5406 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7 responded 307 in 0.0334 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7 responded 204 in 58.2930 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7 responded 307 in 0.0373 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP PUT /api/caddies/7 responded 409 in 22.7921 ms
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: https://localhost:7006
+{yyyy-MM-dd HH:mm:ss} [INF] Now listening on: http://localhost:5039
+{yyyy-MM-dd HH:mm:ss} [INF] Application started. Press Ctrl+C to shut down.
+{yyyy-MM-dd HH:mm:ss} [INF] Hosting environment: Development
+{yyyy-MM-dd HH:mm:ss} [INF] Content root path: C:\Users\Issam\Desktop\hepl\B3\C-sharp\NeedfulThings\NeedfulThings
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/v1 responded 200 in 149.5461 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 47.4836 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /scalar/scalar.js responded 304 in 47.4835 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /openapi/v1.json responded 200 in 21.2677 ms
+{yyyy-MM-dd HH:mm:ss} [INF] HTTP GET /api/authors responded 200 in 97.2462 ms

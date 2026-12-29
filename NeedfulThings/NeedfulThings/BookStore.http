@@ -1,0 +1,139 @@
+@baseUrl = http://localhost:5039
+
+### ===== 0. ETAT INITIAL (base fraiche apres le Seed) =====
+
+GET {{baseUrl}}/api/books
+
+###
+
+GET {{baseUrl}}/api/caddies
+
+### ===== 1. RELATION : changer l'auteur d'un livre =====
+
+PUT {{baseUrl}}/api/books/1/author/2
+
+###
+
+GET {{baseUrl}}/api/authors/2/books
+
+### ===== 2. PANIER : lignes, montant, changement de prix =====
+
+# @name addItems
+POST {{baseUrl}}/api/caddies/5/items
+Content-Type: application/json
+
+[
+  { "bookId": 1, "quantity": 2 },
+  { "bookId": 3, "quantity": 1 }
+]
+
+###
+
+PUT {{baseUrl}}/api/books/1
+Content-Type: application/json
+
+{
+  "authorId": 2,
+  "subjectId": 1,
+  "title": "Le jardin secret de Léa",
+  "isbn": "9782000000013",
+  "pageCount": 240,
+  "stockQuantity": 18,
+  "price": 18.90,
+  "publishYear": 2020
+}
+
+###
+
+GET {{baseUrl}}/api/caddies/5
+
+### ===== 3. VENDEURS : creation et association =====
+
+# @name createSeller
+POST {{baseUrl}}/api/sellers
+Content-Type: application/json
+
+{ "name": "Vendeur Test", "vat": "BE9{{$randomInt 100000000 999999999}}" }
+
+###
+
+POST {{baseUrl}}/api/sellers/{{createSeller.response.body.$.id}}/books
+Content-Type: application/json
+
+{ "bookId": 3, "quantityInStock": 10, "price": 27.50 }
+
+###
+
+GET {{baseUrl}}/api/books/3/sellers
+
+### ===== 4. FILTRES =====
+
+GET {{baseUrl}}/api/books?subjectId=2&minPrice=30&maxPrice=40
+
+###
+
+GET {{baseUrl}}/api/caddies?clientId=1&from=2026-10-05&to=2026-10-05
+
+### ===== 5. ERREURS ATTENDUES =====
+
+POST {{baseUrl}}/api/books
+Content-Type: application/json
+
+{
+  "authorId": 1,
+  "subjectId": 1,
+  "title": "Cle de controle fausse",
+  "isbn": "9782000009020",
+  "pageCount": 100,
+  "stockQuantity": 1,
+  "price": 10,
+  "publishYear": 2020
+}
+
+###
+
+DELETE {{baseUrl}}/api/books/1
+
+### ===== 6. PANIER PAYE : immuable (409) =====
+
+POST {{baseUrl}}/api/caddies/1/items
+Content-Type: application/json
+
+[ { "bookId": 3, "quantity": 1 } ]
+
+###
+
+DELETE {{baseUrl}}/api/caddies/1
+
+### ===== 7. PAIEMENT (une seule fois : relancer sur une base fraiche) =====
+
+# @name caddy7
+GET {{baseUrl}}/api/caddies/7
+
+###
+
+PUT {{baseUrl}}/api/caddies/7/items/{{caddy7.response.body.$.items[0].id}}
+Content-Type: application/json
+
+{ "quantity": 3 }
+
+###
+
+PUT {{baseUrl}}/api/caddies/7
+Content-Type: application/json
+
+{ "payed": true }
+
+###
+
+PUT {{baseUrl}}/api/caddies/7/items/{{caddy7.response.body.$.items[0].id}}
+Content-Type: application/json
+
+{ "quantity": 1 }
+
+###
+
+PUT {{baseUrl}}/api/caddies/7
+Content-Type: application/json
+
+{ "payed": true }
