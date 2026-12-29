@@ -3,170 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\migrations\\bookstorecontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\migrations\\bookstorecontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\migrations\\20261212171359_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\migrations\\20261212171359_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\bookstore.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\bookstore.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\dtos\\sellerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\dtos\\sellerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\dtos\\caddydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\dtos\\caddydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\services\\sellerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\services\\sellerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\mappers\\sellermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\mappers\\sellermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\mappers\\clientmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\mappers\\clientmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\mappers\\bookmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\mappers\\bookmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\mappers\\authormapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\mappers\\authormapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\mappers\\caddymapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\mappers\\caddymapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\services\\caddyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\services\\caddyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\dtos\\subjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\dtos\\subjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\application\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\application\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\bookstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\bookstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\presentation\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\presentation\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\caddy_items.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\caddy_items.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\caddies.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\caddies.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\seller_items.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\seller_items.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\sellers.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\sellers.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\clients.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\clients.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\books.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\books.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\authors.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\authors.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\data\\subjects.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\data\\subjects.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\seed\\csvfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\seed\\csvfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\selleritemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\selleritemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\sellerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\sellerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\caddyitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\caddyitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\caddyconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\caddyconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\clientconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\clientconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\bookconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\bookconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\authorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\authorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\infrastructure\\configurations\\subjectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\infrastructure\\configurations\\subjectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\domain\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\domain\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -235,6 +71,14 @@
       "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\domain\\exceptions\\conflictexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\bookstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\bookstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|c:\\users\\issam\\desktop\\hepl\\b3\\c-sharp\\needfulthings\\needfulthings\\domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F73483C8-4E66-492F-8C65-42EF234C1975}|NeedfulThings\\BookStore.csproj|solutionrelative:needfulthings\\domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -258,7 +102,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -275,515 +119,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "BookStoreContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Migrations\\BookStoreContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Migrations\\BookStoreContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Migrations\\BookStoreContextModelSnapshot.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Migrations\\BookStoreContextModelSnapshot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T02:01:19.706Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BookService.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\BookService.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Services\\BookService.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\BookService.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Services\\BookService.cs",
-              "ViewState": "AgIAAL8AAAAAAAAAAAAgwNQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:47:39.452Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SellerService.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\SellerService.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Services\\SellerService.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\SellerService.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Services\\SellerService.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAYwDkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:09:11.476Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CaddyDto.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\CaddyDto.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\DTOs\\CaddyDto.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\CaddyDto.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\DTOs\\CaddyDto.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBAAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:33:17.83Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SellerDto.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\SellerDto.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\DTOs\\SellerDto.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\SellerDto.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\DTOs\\SellerDto.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:08:44.57Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BookStore.http",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.http",
-              "RelativeDocumentMoniker": "NeedfulThings\\BookStore.http",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.http",
-              "RelativeToolTip": "NeedfulThings\\BookStore.http",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAqwIMAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-12-12T17:15:26.855Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AuthorDto.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\AuthorDto.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\DTOs\\AuthorDto.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\AuthorDto.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\DTOs\\AuthorDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:30:29.914Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "SellerMapper.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\SellerMapper.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Mappers\\SellerMapper.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\SellerMapper.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Mappers\\SellerMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:49:31.814Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20261212171359_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Migrations\\20261212171359_InitialCreate.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Migrations\\20261212171359_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Migrations\\20261212171359_InitialCreate.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Migrations\\20261212171359_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:14:00.212Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AuthorService.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\AuthorService.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Services\\AuthorService.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\AuthorService.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Services\\AuthorService.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAgwG4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:50:36.693Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ClientService.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\ClientService.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Services\\ClientService.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\ClientService.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Services\\ClientService.cs",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAgwIUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:50:49.375Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ClientMapper.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\ClientMapper.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Mappers\\ClientMapper.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\ClientMapper.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Mappers\\ClientMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:49:25.039Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "BookMapper.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\BookMapper.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Mappers\\BookMapper.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\BookMapper.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Mappers\\BookMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:47:55.797Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AuthorMapper.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\AuthorMapper.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Mappers\\AuthorMapper.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\AuthorMapper.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Mappers\\AuthorMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:49:10.896Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CaddyMapper.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\CaddyMapper.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Mappers\\CaddyMapper.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Mappers\\CaddyMapper.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Mappers\\CaddyMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:47:57.448Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CaddyService.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\CaddyService.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\Services\\CaddyService.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\Services\\CaddyService.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\Services\\CaddyService.cs",
-              "ViewState": "AgIAAB0BAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T01:47:34.082Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "BookDto.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\BookDto.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\DTOs\\BookDto.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\BookDto.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\DTOs\\BookDto.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAlwBAAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:33:05.929Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "caddy_items.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\caddy_items.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\caddy_items.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\caddy_items.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\caddy_items.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:06:54.754Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Program.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Program.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Program.cs",
-              "RelativeToolTip": "NeedfulThings\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T13:36:34.083Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ClientDto.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\ClientDto.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\DTOs\\ClientDto.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\ClientDto.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\DTOs\\ClientDto.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBcAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:33:41.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "SubjectDto.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\SubjectDto.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Application\\DTOs\\SubjectDto.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Application\\DTOs\\SubjectDto.cs",
-              "RelativeToolTip": "NeedfulThings\\Application\\DTOs\\SubjectDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:34:05.427Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "caddies.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\caddies.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\caddies.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\caddies.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\caddies.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:06:46.819Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "seller_items.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\seller_items.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\seller_items.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\seller_items.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\seller_items.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:06:38.398Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "sellers.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\sellers.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\sellers.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\sellers.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\sellers.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:06:31.006Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "ClientsController.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Presentation\\Controllers\\ClientsController.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Presentation\\Controllers\\ClientsController.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Presentation\\Controllers\\ClientsController.cs",
-              "RelativeToolTip": "NeedfulThings\\Presentation\\Controllers\\ClientsController.cs",
-              "ViewState": "AgIAAH8AAAAAAAAAAAAgwJQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:07:21.964Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "BookStore.csproj",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj",
-              "RelativeDocumentMoniker": "NeedfulThings\\BookStore.csproj",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj",
-              "RelativeToolTip": "NeedfulThings\\BookStore.csproj",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-21T13:51:34.923Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "clients.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\clients.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\clients.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\clients.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\clients.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:06:12.49Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "SeedData.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\SeedData.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\SeedData.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\SeedData.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\SeedData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0BAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:04:57.686Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\appsettings.json",
-              "RelativeDocumentMoniker": "NeedfulThings\\appsettings.json",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\appsettings.json",
-              "RelativeToolTip": "NeedfulThings\\appsettings.json",
-              "ViewState": "AgIAABMAAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-12T17:07:49.857Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "books.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\books.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\books.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\books.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\books.csv",
-              "ViewState": "AgIAAAgAAAAAAAAAAADwvx4AAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:06:04.725Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "authors.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\authors.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\authors.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\authors.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\authors.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:05:54.177Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "subjects.csv",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\subjects.csv",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\Data\\subjects.csv",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\Data\\subjects.csv",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\Data\\subjects.csv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-12T17:05:39.658Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "CsvFile.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\CsvFile.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Seed\\CsvFile.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Seed\\CsvFile.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Seed\\CsvFile.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:04:46.398Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "SellerItemConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\SellerItemConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\SellerItemConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\SellerItemConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\SellerItemConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:02:07.924Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "SellerConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\SellerConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\SellerConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\SellerConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\SellerConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:01:48.349Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "CaddyItemConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\CaddyItemConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\CaddyItemConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\CaddyItemConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\CaddyItemConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:01:34.4Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "CaddyConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\CaddyConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\CaddyConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\CaddyConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\CaddyConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:01:18.327Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "ClientConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\ClientConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\ClientConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\ClientConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\ClientConfiguration.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:00:58.89Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "BookConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\BookConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\BookConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\BookConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\BookConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:00:45.265Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "AuthorConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\AuthorConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\AuthorConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\AuthorConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\AuthorConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T17:00:28.105Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "SubjectConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\SubjectConfiguration.cs",
-              "RelativeDocumentMoniker": "NeedfulThings\\Infrastructure\\Configurations\\SubjectConfiguration.cs",
-              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Infrastructure\\Configurations\\SubjectConfiguration.cs",
-              "RelativeToolTip": "NeedfulThings\\Infrastructure\\Configurations\\SubjectConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T16:58:49.456Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
               "Title": "ICaddyRepository.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\ICaddyRepository.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\ICaddyRepository.cs",
@@ -795,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 0,
               "Title": "IBookRepository.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\IBookRepository.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\IBookRepository.cs",
@@ -803,11 +138,12 @@
               "RelativeToolTip": "NeedfulThings\\Domain\\Repositories\\IBookRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T21:12:34.482Z"
+              "WhenOpened": "2026-11-28T21:12:34.482Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 2,
               "Title": "Seller.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\Seller.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\Seller.cs",
@@ -819,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 3,
               "Title": "SellerItem.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\SellerItem.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\SellerItem.cs",
@@ -831,7 +167,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 4,
               "Title": "CaddyItem.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\CaddyItem.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\CaddyItem.cs",
@@ -843,7 +179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 5,
               "Title": "Caddy.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\Caddy.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\Caddy.cs",
@@ -855,7 +191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 6,
               "Title": "Client.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\Client.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\Client.cs",
@@ -867,7 +203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 7,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\Book.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\Book.cs",
@@ -879,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 8,
               "Title": "Author.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\Author.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\Author.cs",
@@ -891,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 9,
               "Title": "Subject.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Entities\\Subject.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Entities\\Subject.cs",
@@ -903,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 10,
               "Title": "ISellerRepository.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\ISellerRepository.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\ISellerRepository.cs",
@@ -915,7 +251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 11,
               "Title": "IClientRepository.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\IClientRepository.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\IClientRepository.cs",
@@ -927,7 +263,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 12,
               "Title": "IAuthorRepository.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\IAuthorRepository.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\IAuthorRepository.cs",
@@ -939,7 +275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 13,
               "Title": "ISubjectRepository.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\ISubjectRepository.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\ISubjectRepository.cs",
@@ -951,7 +287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 14,
               "Title": "CaddyLine.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Repositories\\CaddyLine.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Repositories\\CaddyLine.cs",
@@ -963,7 +299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 15,
               "Title": "PaymentResult.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Enum\\PaymentResult.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Enum\\PaymentResult.cs",
@@ -975,7 +311,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Program.cs",
+              "RelativeDocumentMoniker": "NeedfulThings\\Program.cs",
+              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Program.cs",
+              "RelativeToolTip": "NeedfulThings\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T13:36:34.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "ConflictException.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Exceptions\\ConflictException.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Exceptions\\ConflictException.cs",
@@ -987,7 +335,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 19,
               "Title": "NotFoundException.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Exceptions\\NotFoundException.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Exceptions\\NotFoundException.cs",
@@ -999,7 +347,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 18,
+              "Title": "BookStore.csproj",
+              "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj",
+              "RelativeDocumentMoniker": "NeedfulThings\\BookStore.csproj",
+              "ToolTip": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\BookStore.csproj",
+              "RelativeToolTip": "NeedfulThings\\BookStore.csproj",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T13:51:34.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "ValidationException.cs",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Domain\\Exceptions\\ValidationException.cs",
               "RelativeDocumentMoniker": "NeedfulThings\\Domain\\Exceptions\\ValidationException.cs",
@@ -1011,7 +371,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 21,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "NeedfulThings\\Properties\\launchSettings.json",
@@ -1023,7 +383,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 22,
               "Title": "README.md",
               "DocumentMoniker": "C:\\Users\\Issam\\Desktop\\hepl\\B3\\C-sharp\\NeedfulThings\\NeedfulThings\\README.md",
               "RelativeDocumentMoniker": "NeedfulThings\\README.md",

@@ -8,6 +8,4 @@ namespace BookStore.Application.Mappers;
 public partial class AuthorMapper
 {
     public partial AuthorDto ToDto(Author entity);
-    public partial Author ToEntity(AuthorInputDto dto);
-    public partial void ToEntity(AuthorInputDto dto, Author entity);
 }

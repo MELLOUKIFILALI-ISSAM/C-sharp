@@ -8,7 +8,6 @@ namespace BookStore.Application.Mappers;
 public partial class SellerMapper
 {
     public partial SellerDto ToDto(Seller entity);
-    public partial Seller ToEntity(SellerInputDto dto);
 
     [MapProperty("Book.Title", nameof(SellerBookDto.BookTitle))]
     public partial SellerBookDto ToDto(SellerItem item);

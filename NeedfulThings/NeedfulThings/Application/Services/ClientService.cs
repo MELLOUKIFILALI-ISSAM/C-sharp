@@ -43,11 +43,8 @@ public class ClientService
 
     public async Task<ClientDto> Create(ClientInputDto dto)
     {
-        await Check(dto, null);
-
-        Client client = clientMapper.ToEntity(dto);
-        Clean(client);
-
+        Client client = new Client();
+        await Fill(client, dto, null);
         await clients.AddAsync(client);
         return clientMapper.ToDto(client);
     }
@@ -55,11 +52,7 @@ public class ClientService
     public async Task Update(int id, ClientInputDto dto)
     {
         Client client = await GetClientOrThrow(id);
-        await Check(dto, id);
-
-        clientMapper.ToEntity(dto, client);
-        Clean(client);
-
+        await Fill(client, dto, id);
         await clients.SaveChangesAsync();
     }
 
@@ -103,32 +96,29 @@ public class ClientService
         return client;
     }
 
-    private async Task Check(ClientInputDto dto, int? excludedClientId)
+    private async Task Fill(Client client, ClientInputDto dto, int? excludedClientId)
     {
-        StringRules.Required(dto.LastName, "LastName");
-        StringRules.Required(dto.FirstName, "FirstName");
+        string lastName = StringRules.Required(dto.LastName, "LastName");
+        string firstName = StringRules.Required(dto.FirstName, "FirstName");
         string email = StringRules.Required(dto.Email, "Email");
-        StringRules.Required(dto.Address, "Address");
-        StringRules.Required(dto.PostalCode, "PostalCode");
-        StringRules.Required(dto.City, "City");
-        StringRules.Required(dto.Country, "Country");
+        string address = StringRules.Required(dto.Address, "Address");
+        string postalCode = StringRules.Required(dto.PostalCode, "PostalCode");
+        string city = StringRules.Required(dto.City, "City");
+        string country = StringRules.Required(dto.Country, "Country");
 
         bool emailExists = await clients.EmailExistsAsync(email, excludedClientId);
         if (emailExists)
         {
             throw new ConflictException("Email " + email + " is already used.");
         }
-    }
 
-    private static void Clean(Client client)
-    {
-        client.LastName = client.LastName.Trim();
-        client.FirstName = client.FirstName.Trim();
-        client.Email = client.Email.Trim();
-        client.Address = client.Address.Trim();
-        client.PostalCode = client.PostalCode.Trim();
-        client.City = client.City.Trim();
-        client.Country = client.Country.Trim();
-        client.Phone = StringRules.Optional(client.Phone);
+        client.LastName = lastName;
+        client.FirstName = firstName;
+        client.Email = email;
+        client.Address = address;
+        client.PostalCode = postalCode;
+        client.City = city;
+        client.Country = country;
+        client.Phone = StringRules.Optional(dto.Phone);
     }
 }

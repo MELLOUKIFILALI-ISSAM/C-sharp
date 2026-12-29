@@ -43,11 +43,8 @@ public class AuthorService
 
     public async Task<AuthorDto> Create(AuthorInputDto dto)
     {
-        Check(dto);
-
-        Author author = authorMapper.ToEntity(dto);
-        Clean(author);
-
+        Author author = new Author();
+        Fill(author, dto);
         await authors.AddAsync(author);
         return authorMapper.ToDto(author);
     }
@@ -55,11 +52,7 @@ public class AuthorService
     public async Task Update(int id, AuthorInputDto dto)
     {
         Author author = await GetAuthorOrThrow(id);
-        Check(dto);
-
-        authorMapper.ToEntity(dto, author);
-        Clean(author);
-
+        Fill(author, dto);
         await authors.SaveChangesAsync();
     }
 
@@ -90,22 +83,19 @@ public class AuthorService
         return author;
     }
 
-    private static void Check(AuthorInputDto dto)
+    private static void Fill(Author author, AuthorInputDto dto)
     {
-        StringRules.Required(dto.LastName, "LastName");
-        StringRules.Required(dto.FirstName, "FirstName");
-
+        string lastName = StringRules.Required(dto.LastName, "LastName");
+        string firstName = StringRules.Required(dto.FirstName, "FirstName");
         DateOnly today = DateOnly.FromDateTime(DateTime.Today);
 
         if (dto.BirthDate >= today)
         {
             throw new ValidationException("BirthDate must be before today.");
         }
-    }
 
-    private static void Clean(Author author)
-    {
-        author.LastName = author.LastName.Trim();
-        author.FirstName = author.FirstName.Trim();
+        author.LastName = lastName;
+        author.FirstName = firstName;
+        author.BirthDate = dto.BirthDate;
     }
 }

@@ -61,11 +61,8 @@ public class BookService
 
     public async Task<BookDto> Create(BookInputDto dto)
     {
-        await Check(dto, null);
-
-        Book book = bookMapper.ToEntity(dto);
-        Clean(book);
-
+        Book book = new Book();
+        await Fill(book, dto, null);
         await books.AddAsync(book);
         return bookMapper.ToDto(book);
     }
@@ -73,11 +70,7 @@ public class BookService
     public async Task Update(int id, BookInputDto dto)
     {
         Book book = await GetBookOrThrow(id);
-        await Check(dto, id);
-
-        bookMapper.ToEntity(dto, book);
-        Clean(book);
-
+        await Fill(book, dto, id);
         await books.UpdateAsync(book);
     }
 
@@ -160,9 +153,9 @@ public class BookService
         return book;
     }
 
-    private async Task Check(BookInputDto dto, int? excludedBookId)
+    private async Task Fill(Book book, BookInputDto dto, int? excludedBookId)
     {
-        StringRules.Required(dto.Title, "Title");
+        string title = StringRules.Required(dto.Title, "Title");
         string isbn = StringRules.Required(dto.Isbn, "Isbn");
 
         if (IsbnValidator.IsValid(isbn) == false)
@@ -203,11 +196,14 @@ public class BookService
         {
             throw new ConflictException("Isbn " + isbn + " is already used.");
         }
-    }
 
-    private static void Clean(Book book)
-    {
-        book.Title = book.Title.Trim();
-        book.Isbn = book.Isbn.Trim();
+        book.Title = title;
+        book.Isbn = isbn;
+        book.AuthorId = dto.AuthorId;
+        book.SubjectId = dto.SubjectId;
+        book.PageCount = dto.PageCount;
+        book.StockQuantity = dto.StockQuantity;
+        book.Price = dto.Price;
+        book.PublishYear = dto.PublishYear;
     }
 }
