@@ -50,12 +50,12 @@ public class SellerService
             throw new ConflictException("Vat " + vat + " is already used.");
         }
 
-        Seller seller = new Seller();
+        Seller seller = mapper.ToEntity(dto);
         seller.Name = name;
         seller.Vat = vat;
 
         await sellers.AddAsync(seller);
-        return mapper.ToDto(seller);
+        return mapper.ToDto(seller);    
     }
 
     public async Task<List<SellerBookDto>> GetBooks(int sellerId)
@@ -96,13 +96,20 @@ public class SellerService
     public async Task<SellerBookDto> AddBook(int sellerId, SellerBookCreateDto dto)
     {
         await GetSellerOrThrow(sellerId);
-        CheckPrice(dto.Price);
 
         Book? book = await books.GetByIdAsync(dto.BookId);
         if (book == null)
         {
             throw new ValidationException("Book " + dto.BookId + " does not exist.");
         }
+
+        decimal price = book.Price;
+        if (dto.Price.HasValue)
+        {
+            price = dto.Price.Value;
+        }
+
+        CheckPrice(price);
 
         SellerItem? existing = await sellers.GetItemAsync(sellerId, dto.BookId);
         if (existing != null)
@@ -115,7 +122,7 @@ public class SellerService
         item.BookId = dto.BookId;
         item.Book = book;
         item.QuantityInStock = dto.QuantityInStock;
-        item.Price = dto.Price;
+        item.Price = price;
 
         await sellers.AddItemAsync(item);
         return mapper.ToDto(item);
@@ -124,7 +131,6 @@ public class SellerService
     public async Task UpdateBook(int sellerId, int bookId, SellerBookUpdateDto dto)
     {
         await GetSellerOrThrow(sellerId);
-        CheckPrice(dto.Price);
 
         SellerItem? item = await sellers.GetItemAsync(sellerId, bookId);
         if (item == null)
@@ -132,8 +138,13 @@ public class SellerService
             throw new NotFoundException("Seller " + sellerId + " does not offer book " + bookId + ".");
         }
 
+        if (dto.Price.HasValue)
+        {
+            CheckPrice(dto.Price.Value);
+            item.Price = dto.Price.Value;
+        }
+
         item.QuantityInStock = dto.QuantityInStock;
-        item.Price = dto.Price;
         await sellers.SaveChangesAsync();
     }
 
