@@ -16,6 +16,7 @@ public class BookRepository : IBookRepository
     public async Task<List<Book>> SearchAsync(int? authorId, int? subjectId, decimal? minPrice, decimal? maxPrice, bool? inStock)
     {
         IQueryable<Book> query = context.Books
+            // .AsQueryable()
             .Include(b => b.Author)
             .Include(b => b.Subject);
 
